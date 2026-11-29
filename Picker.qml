@@ -2,6 +2,7 @@ import Quickshell
 import Quickshell.Wayland
 import QtQuick
 import qs.Commons
+import qs.Commons as Commons
 import qs.Ui
 
 // Summoned by `browser-picker` with {"command": "...", "url": "...", "options": [{id, label, key, icon, glyph}]}.
@@ -21,12 +22,12 @@ Item {
   property int selectedIndex: 0
   property string lastChoice: ""
 
-  property color background: Color.menu.background
-  property color foreground: Color.menu.text
-  property color scrim: Color.menu.scrim
-  property color selectedBackground: Color.menu.selectedBackground
-  property color selectedText: Color.menu.selectedText
-  property var borderSpec: Border.surfaceSpec("menu", "border", Color.menu.border, Math.max(1, Style.space(2)))
+  property color background: Commons.Color.menu.background
+  property color foreground: Commons.Color.menu.text
+  property color scrim: Commons.Color.menu.scrim
+  property color selectedBackground: Commons.Color.menu.selectedBackground
+  property color selectedText: Commons.Color.menu.selectedText
+  property var borderSpec: Border.surfaceSpec("menu", "border", Commons.Color.menu.border, Math.max(1, Style.space(2)))
   readonly property int cornerRadius: Style.cornerRadius
   property string fontFamily: Style.font.menuFamily
   property int padding: Style.spacing.panelPadding
